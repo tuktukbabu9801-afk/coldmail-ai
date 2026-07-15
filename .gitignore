@@ -1,0 +1,5 @@
+venv/
+scraper.pid
+scraper.log
+agencies_raw.csv
+search_test.py
